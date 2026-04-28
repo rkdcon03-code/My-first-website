@@ -1,0 +1,38 @@
+.container {
+    height: 200px;
+    border: 2px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    height: 500px;
+    flex-direction: column;
+    background-color: lightgray;
+    
+        
+    
+    
+}
+.img {
+    width: 200px;
+    height: 300px;
+    border: 2px solid black;
+    border-radius: 20px;
+
+}
+h1{
+    border: 2px solid red;
+    color: green;
+}
+p{
+    border: 2px solid blue;
+    color: red;
+}
+
+
+    
+    
+    
+    
+    
+    

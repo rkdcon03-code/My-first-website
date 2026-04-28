@@ -1,0 +1,191 @@
+*{
+    box-sizing: border-box;
+    transition: all 0.2s ease;
+}
+
+body{
+    margin:0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: white;
+}
+
+/* ===== HEADER ===== */
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 30px;
+    background:blue;
+    color:white;
+    position: sticky;
+    top:0;
+    z-index:1000;
+    box-shadow:0 2px 10px rgba(0,0,0,0.2);
+}
+
+.logo{
+    font-size:22px;
+    font-weight:bold;
+    letter-spacing:1px;
+}
+
+.nav{
+    display:flex;
+}
+
+.nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-size:16px;
+    position:relative;
+}
+
+/* underline animation */
+.nav a::after{
+    content:"";
+    position:absolute;
+    width:0;
+    height:2px;
+    background:red;
+    left:0;
+    bottom:-5px;
+    transition:0.3s;
+}
+
+.nav a:hover::after{
+    width:100%;
+}
+
+/* ===== PRODUCTS ===== */
+.container{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding:20px;
+}
+
+.card{
+    flex: 1 1 150px;
+    max-width: 180px;
+    border:1px solid #ddd;
+    padding:10px;
+    border-radius:10px;
+    text-align:center;
+    background:#f9f9f9;
+    box-shadow:0 2px 5px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform: translateY(-5px);
+}
+
+/* ===== IMAGE ===== */
+img{
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius:20px;
+}
+
+/* ===== TEXT ===== */
+.price{
+   color:blue;
+   font-weight:bold;
+   font-size:18px;
+}
+
+/* ===== BUTTON ===== */
+button{
+    background: red;
+    color:white;
+    padding:8px;
+    margin:5px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background: black;
+}
+
+button:active{
+    transform: scale(0.95);
+}
+.btn1{
+    background: green;
+}
+
+.btn2{
+    background: blue;
+}
+.btn3{
+    background: orange;
+}
+.btn4{
+    background: purple;
+}
+.btn5{
+    background: red;
+}
+.btn6{
+    background: yellow;
+}
+.btn7{
+    background: lightblue;
+}
+.btn8{
+    background: lightgreen;
+}
+.btn9{
+    background: orange;
+}
+.btn10{
+    background: purple;
+}
+.btn11{
+    background: red;
+}
+.btn12{
+    background: yellow;
+}
+.btn13{
+    background: green;
+}
+.btn14{
+    background: blue;
+}
+.btn15{
+    background: orange;
+}
+.btn16{
+    background: purple;
+}
+.btn17{
+    background: red;
+}
+.btn18{
+    background: yellow;
+}
+.btn19{
+    background: green;
+}
+.btn20{
+    background: blue;
+}
+.btn21{
+    background: orange;
+}
+.btn22{
+    background: purple;
+}
+
+
+#cart-items div {
+  border: 1px solid #ccc;
+  padding: 10px;
+  margin: 10px;
+}
